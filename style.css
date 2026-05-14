@@ -1,0 +1,182 @@
+:root {
+    --black: #0a0a0a;
+    --dark-grey: #1a1a1a;
+    --gold: #c5a059;
+    /* Dorado metálico */
+    --silver: #e0e0e0;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    /* Tipografía moderna y limpia */
+    background-color: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+/* 2. NAVEGACIÓN (HEADER) */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    align-items: center;
+    background-color: rgba(10, 10, 10, 0.95);
+    border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+    position: fixed;
+    /* Se queda arriba al bajar */
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--silver);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.btn-gold-nav {
+    background: var(--gold);
+    color: var(--black) !important;
+    padding: 10px 20px;
+    border-radius: 2px;
+    font-weight: bold;
+}
+
+/* 3. SECCIÓN HERO (ESTA ES LA PARTE MODIFICADA CON TU LOGO) */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+
+    /* CAPA OSCURA + TU IMAGEN */
+    background: url('logo-gym.jpeg');
+    /* RECUERDA: Tu imagen debe llamarse así */
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 0 8%;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin-top: 80px;
+    /* Para que no lo tape el header */
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 8vw, 70px);
+    /* Tamaño que se ajusta a la pantalla */
+    font-weight: 900;
+    line-height: 1.1;
+    text-shadow: 2px 4px 15px rgba(0, 0, 0, 0.9);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 span {
+    color: var(--gold);
+    display: block;
+    font-size: 0.6em;
+    letter-spacing: 5px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: var(--silver);
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--black);
+    padding: 18px 45px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.4s;
+    border: 2px solid var(--gold);
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+/* 4. SECCIÓN DE SERVICIOS (DISCIPLINAS) */
+.services {
+    padding: 100px 8%;
+    background-color: var(--black);
+}
+
+.services h2 {
+    text-align: center;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 60px;
+    color: var(--gold);
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.service-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    border-bottom: 1px solid #222;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.service-item:hover {
+    color: var(--gold);
+    padding-left: 20px;
+    background: linear-gradient(to right, rgba(197, 160, 89, 0.05), transparent);
+}
+
+.service-item .icon {
+    font-size: 24px;
+    color: var(--gold);
+}
